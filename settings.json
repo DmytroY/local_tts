@@ -1,0 +1,9 @@
+{
+    "ocr_lang": "latin",
+    "voice_model": "voices/cs_CZ-kasandra-medium.onnx",
+    "volume": 1.0,
+    "length_scale": 1.7,
+    "noise_scale": 0.0,
+    "noise_w_scale": 1.0,
+    "normalize_audio": false
+}
