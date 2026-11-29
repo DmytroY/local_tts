@@ -1,8 +1,11 @@
 {
     "ocr_lang": "latin",
+    "ocr_det_model": "models/PP-OCRv6_det_small.onnx",
+    "ocr_cls_model": "models/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+    "ocr_rec_model": "models/latin_PP-OCRv5_rec_mobile.onnx",
     "voice_model": "voices/cs_CZ-kasandra-medium.onnx",
     "volume": 1.0,
-    "length_scale": 1.7,
+    "length_scale": 0.5,
     "noise_scale": 0.0,
     "noise_w_scale": 1.0,
     "normalize_audio": false
