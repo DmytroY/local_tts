@@ -40,11 +40,6 @@ class OCREngine:
     if warmup:
       self.warmup()
 
-  # def warmup(self) -> None:
-  #   """Load OCR models and warm up ONNX Runtime sessions at startup."""
-  #   dummy_img = np.full((64, 128, 3), 255, dtype=np.uint8)
-  #   self.engine(dummy_img)
-
   def warmup(self) -> None:
     """Load det, cls, and rec models at startup using a synthetic text image."""
     dummy_img = np.full((100, 300, 3), 255, dtype=np.uint8)

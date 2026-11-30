@@ -12,3 +12,9 @@ https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md
 
 
 py -m pip install sounddevice numpy
+
+## Building
+
+```
+pyinstaller --noconfirm --onedir --console --name local_tts --collect-all onnxruntime --collect-all rapidocr --collect-all piper main.py
+```

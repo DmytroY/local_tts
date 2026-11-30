@@ -5,8 +5,9 @@
     "ocr_rec_model": "models/latin_PP-OCRv5_rec_mobile.onnx",
     "voice_model": "voices/cs_CZ-kasandra-medium.onnx",
     "volume": 1.0,
-    "length_scale": 0.5,
+    "length_scale": 1.5,
     "noise_scale": 0.0,
     "noise_w_scale": 1.0,
-    "normalize_audio": false
+    "normalize_audio": false,
+    "capture_hotkey": "<ctrl>+<alt>+s"
 }
